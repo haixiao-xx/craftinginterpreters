@@ -1,0 +1,23 @@
+#include"common.h"
+#include"chunk.h"
+#include"debug.h"
+#include<stdio.h>
+int main(int argc, char* argv[])
+{
+	Chunk chunk;
+	InitChunk(&chunk);
+
+	int constant = addConstant(&chunk, 1.2);
+	WriteChunk(&chunk, OP_CONSTANT,123);
+	WriteChunk(&chunk, constant,123);
+
+	WriteChunk(&chunk, OP_RETURN,123);
+	WriteChunk(&chunk, OP_RETURN,123);
+	WriteChunk(&chunk, OP_RETURN, 124);
+	disassembleChunk(&chunk, "test chunk");
+
+
+
+	FreeChunk(&chunk);
+	return 0;
+}

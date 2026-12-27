@@ -1,2 +1,80 @@
 # craftinginterpreters
 Learning and implementing interpreters and bytecode virtual machines in C, following Crafting Interpreters by Robert Nystrom.
+# Crafting Interpreters
+
+My implementation and learning notes based on the book **Crafting Interpreters** by Robert Nystrom.
+
+This repository documents my progress in learning how interpreters and virtual machines work by implementing the code step by step.
+
+## Project Progress
+
+### Part III: A Bytecode Virtual Machine (clox)
+
+- [x] Chapter 14: Chunks of Bytecode
+
+### Chapter 14: Chunks of Bytecode
+
+Implemented the basic bytecode chunk system, including:
+
+- Bytecode storage and management.
+- Dynamic memory allocation and resizing.
+- Line number information for bytecode instructions.
+- Constant pool management.
+- Bytecode disassembly and debugging utilities.
+
+## Project Structure
+
+```text
+craftinginterpreters/
+├── CMakeLists.txt
+├── include/
+├── src/
+│   ├── chunk.c
+│   ├── debug.c
+│   ├── memory.c
+│   └── value.c
+└── test/
+    └── main.c
+```
+
+## Requirements
+
+- CMake 3.15 or later
+- A C compiler
+- Visual Studio 2019 (optional)
+
+## Build
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd craftinginterpreters
+```
+
+Configure the project:
+
+```bash
+cmake -S . -B build
+```
+
+Build:
+
+```bash
+cmake --build build --config Debug
+```
+
+Run the test executable:
+
+```bash
+./build/Debug/craftinginterpreters_test.exe
+```
+
+## Reference
+
+- Book: [Crafting Interpreters](https://craftinginterpreters.com/)
+- Author: Robert Nystrom
+
+## License
+
+This repository is intended for educational purposes. The implementation is my own learning work based on the concepts and examples in the book.
