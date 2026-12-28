@@ -10,8 +10,8 @@ This repository documents my progress in learning how interpreters and virtual m
 
 ### Part III: A Bytecode Virtual Machine (clox)
 
-- [x] Chapter 14: Chunks of Bytecode
-
+- [√] Chapter 14: Chunks of Bytecode
+- [√] Chapter 15: A Virtual Machine
 ### Chapter 14: Chunks of Bytecode
 
 Implemented the basic bytecode chunk system, including:
@@ -21,6 +21,16 @@ Implemented the basic bytecode chunk system, including:
 - Line number information for bytecode instructions.
 - Constant pool management.
 - Bytecode disassembly and debugging utilities.
+
+### Chapter 15: A Virtual Machine
+
+- Implemented the virtual machine structure (VM).
+- Added the instruction pointer (ip) to track bytecode execution.
+- Implemented the VM's value stack using a fixed-size array.
+- Added stack pointer management with stackTop.
+- Implemented basic bytecode execution.
+- Added optional bytecode execution tracing for debugging.
+
 
 ## Project Structure
 

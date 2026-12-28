@@ -1,0 +1,34 @@
+#ifndef MY_VM_H
+#define MY_VN_H
+
+#include"chunk.h"
+#include"value.h"
+#define STACK_MAX 256
+typedef struct {
+	Chunk* chunk;
+	uint8_t* ip;// Pointer to the bytecode array containing instructions and operands.
+	Value stack[STACK_MAX];
+	Value* stackTop;
+}VM;
+
+typedef enum
+{
+	INTERPRET_OK,
+	INTERPRET_COMPILE_ERROR,
+	INTERPRET_RUNTIME_ERROR,
+}InterpretResult;
+
+
+
+void initVM();
+void freeVM();
+
+InterpretResult interpret(Chunk* chunk);
+static InterpretResult run();
+
+void push(Value value);
+Value pop();
+
+
+static void resetStack();
+#endif // !MY_VM_H
