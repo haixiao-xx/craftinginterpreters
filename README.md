@@ -12,6 +12,7 @@ This repository documents my progress in learning how interpreters and virtual m
 
 - [√] Chapter 14: Chunks of Bytecode
 - [√] Chapter 15: A Virtual Machine
+- [√] Chapter 15: Scanning on Demand
 ### Chapter 14: Chunks of Bytecode
 
 Implemented the basic bytecode chunk system, including:
@@ -30,6 +31,20 @@ Implemented the basic bytecode chunk system, including:
 - Added stack pointer management with stackTop.
 - Implemented basic bytecode execution.
 - Added optional bytecode execution tracing for debugging.
+### Chapter 16: Scanning on Demand
+
+- Implemented the Scanner module for the clox interpreter.
+- Defined token types and the Token structure.
+- Implemented character-scanning utilities, including advance(), peek(), peekNext(), and match().
+- Implemented whitespace and comment handling.
+- Implemented string and number literal scanning.
+- Implemented identifier and keyword recognition.
+- Used keyword lookup logic to distinguish Lox keywords from ordinary identifiers.
+
+- - - Key Concepts:
+
+- Deterministic Finite Automaton (DFA)
+- Trie and Keyword Recognition
 
 
 ## Project Structure

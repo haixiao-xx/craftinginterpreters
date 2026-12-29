@@ -15,6 +15,8 @@ set(HEADERS
     ${PROJECT_SOURCE_DIR}/include/memory.h
     ${PROJECT_SOURCE_DIR}/include/value.h
     ${PROJECT_SOURCE_DIR}/include/vm.h
+    ${PROJECT_SOURCE_DIR}/include/compiler.h
+    ${PROJECT_SOURCE_DIR}/include/scanner.h
     )
 
 set(SOURCES
@@ -23,6 +25,8 @@ set(SOURCES
     ${PROJECT_SOURCE_DIR}/src/memory.c
     ${PROJECT_SOURCE_DIR}/src/value.c
     ${PROJECT_SOURCE_DIR}/src/vm.c
+    ${PROJECT_SOURCE_DIR}/src/compiler.c
+    ${PROJECT_SOURCE_DIR}/src/scanner.c
     )
 
 if(BUILD_TEST_EXECUTABLES) 

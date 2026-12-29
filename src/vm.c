@@ -1,7 +1,8 @@
+#include<stdio.h>
 #include"vm.h"
 #include"common.h"
 #include"debug.h"
-#include<stdio.h>
+#include"compiler.h"
 VM vm;
 
 void initVM()
@@ -12,11 +13,10 @@ void freeVM()
 {
 
 }
-InterpretResult interpret(Chunk* chunk)
+InterpretResult interpret(const char* source)
 {
-	vm.chunk = chunk;
-	vm.ip = chunk->code;
-	return run();
+	compile(source);
+	return INTERPRET_OK;
 }
 static InterpretResult run()
 {
