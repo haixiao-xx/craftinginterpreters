@@ -15,8 +15,22 @@ void freeVM()
 }
 InterpretResult interpret(const char* source)
 {
-	compile(source);
-	return INTERPRET_OK;
+	Chunk chunk;
+	InitChunk(&chunk);
+
+	if (!compile(source,&chunk))
+	{
+		FreeChunk(&chunk);
+		return INTERPRET_COMPILE_ERROR;
+	}
+
+	vm.chunk = &chunk;
+	vm.ip = chunk.code;
+
+	InterpretResult result = run();
+	FreeChunk(&chunk);
+
+	return result;
 }
 static InterpretResult run()
 {

@@ -1,7 +1,9 @@
 #ifndef MY_COMPILE_H
 #define MY_COMPILE_H
 
-void compile(const char* source);
+#include "vm.h"
+
+bool compile(const char* source, Chunk* chunk);
 
 
 

@@ -124,9 +124,10 @@ static Token number()
 
 static void skipWhitespace()
 {
-	char c = peek();
+	
 	for (;;)
 	{
+		char c = peek();
 		switch (c)
 		{
 		case ' ':
@@ -228,6 +229,10 @@ Token scanToken()
 {
 	skipWhitespace();
 	scanner.start = scanner.current;
+	if (isAtEnd())
+	{
+		return makeToken(TOKEN_EOF);
+	}
 	char c = advance();
 	if (isAlpha(c))
 	{
@@ -267,9 +272,6 @@ Token scanToken()
 	default:
 		break;
 	}
-	if (isAtEnd())
-	{
-		return makeToken(TOKEN_EOF);
-	}
+	
 	return errorToken("Unexpected character.");
 }

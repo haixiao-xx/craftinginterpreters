@@ -1,5 +1,5 @@
 #ifndef MY_VM_H
-#define MY_VN_H
+#define MY_VM_H
 
 #include"chunk.h"
 #include"value.h"
